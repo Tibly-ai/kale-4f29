@@ -1,0 +1,2 @@
+import{t as e}from"./rolldown-runtime.Bi-D_2cA.mjs";function t(e,t){return{description:`Join Kale to earn rewards by creating authentic content about brands you already love. Sign up free and turn your social posts into real money.`,favicon:`https://framerusercontent.com/assets/JpminoT95nouBjVsPTFPKDOupWs.svg`,robots:`max-image-preview:large`,socialImage:`https://framerusercontent.com/assets/cGDleoOfJhKqs6pk1CSNHfWDpng.png`,title:`Kale`}}function n(){return(n=e((()=>{})))()}export{t as n,n as t};
+//# sourceMappingURL=siteMetadata.BjBbgJ5D.mjs.map
